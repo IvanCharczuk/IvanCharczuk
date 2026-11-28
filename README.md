@@ -29,10 +29,4 @@ I take a commercial process apart, find where the days go, and build the system 
 - [How I build skills](https://github.com/IvanCharczuk/skills/blob/main/how-i-build-skills.md): a short guide and a few skills ready to use.
 - Digital Business at UCEMA (2027) · English C2 (Cambridge CPE)
 
-**Stack**
-
-**agents / ai** &nbsp;![Claude Code](https://img.shields.io/badge/Claude_Code-1a1a2e?logo=claude&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-1a1a2e?logo=modelcontextprotocol&logoColor=white) ![Evals](https://img.shields.io/badge/Evals-1a1a2e)
-<br>**data** &nbsp;![Python](https://img.shields.io/badge/Python-1a1a2e?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1a1a2e?logo=postgresql&logoColor=white) ![Looker Studio](https://img.shields.io/badge/Looker_Studio-1a1a2e?logo=looker&logoColor=white)
-<br>**tools** &nbsp;![Git](https://img.shields.io/badge/Git-1a1a2e?logo=git&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-1a1a2e?logo=gnubash&logoColor=white) ![Apps Script](https://img.shields.io/badge/Apps_Script-1a1a2e?logo=googleappsscript&logoColor=white) ![Salesforce](https://img.shields.io/badge/Salesforce-1a1a2e?logo=salesforce&logoColor=white)
-
 [Portfolio](https://icharco.vercel.app) · [LinkedIn](https://linkedin.com/in/ivancharczuk) · [X](https://x.com/ivancharco)
