@@ -1,8 +1,11 @@
-### Ivan Charczuk
+### Hi, I'm Ivan
 
-**AI & Automation for Sales Teams** · Buenos Aires · ES/EN
+I build AI agent workflows and data systems — from spec-driven harnesses and verifiable checks to internal automation at Aleph. AI & Tech at Frontier Argentina.
 
-I take a commercial process apart, find where the days go, and build the system or agent that gives them back.
+- **[spec-harness](https://github.com/IvanCharczuk/spec-harness)**: the harness I use every day to work with coding agents one spec at a time, with verifiable acceptance criteria and cost-based routing.
+- **[skills](https://github.com/IvanCharczuk/skills/blob/main/how-i-build-skills.md)**: a short guide and reusable Claude skills.
+- Digital Business student at UCEMA (2027) · Bilingual ES/EN
+- [X](https://x.com/ivancharco) · [Portfolio](https://icharco.vercel.app) · [LinkedIn](https://linkedin.com/in/ivancharczuk)
 
 <table>
   <tr>
