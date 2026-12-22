@@ -5,7 +5,7 @@ I build AI agent workflows and data systems — from spec-driven harnesses and v
 - **[spec-harness](https://github.com/IvanCharczuk/spec-harness)**: the harness I use every day to work with coding agents one spec at a time, with verifiable acceptance criteria and cost-based routing.
 - **[skills](https://github.com/IvanCharczuk/skills/blob/main/how-i-build-skills.md)**: a short guide and reusable Claude skills.
 - Digital Business student at UCEMA (2027) · Bilingual ES/EN
-- [X](https://x.com/ivancharco) · [Portfolio](https://icharco.vercel.app) · [LinkedIn](https://linkedin.com/in/ivancharczuk)
+- [X](https://x.com/ivancharco) · [Portfolio](https://ivancharcz.uk) · [LinkedIn](https://linkedin.com/in/ivancharczuk)
 
 <table>
   <tr>
@@ -32,4 +32,4 @@ I build AI agent workflows and data systems — from spec-driven harnesses and v
 - [How I build skills](https://github.com/IvanCharczuk/skills/blob/main/how-i-build-skills.md): a short guide and a few skills ready to use.
 - Digital Business at UCEMA (2027) · English C2 (Cambridge CPE)
 
-[Portfolio](https://icharco.vercel.app) · [LinkedIn](https://linkedin.com/in/ivancharczuk) · [X](https://x.com/ivancharco)
+[Portfolio](https://ivancharcz.uk) · [LinkedIn](https://linkedin.com/in/ivancharczuk) · [X](https://x.com/ivancharco)
